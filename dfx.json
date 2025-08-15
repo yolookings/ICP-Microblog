@@ -1,0 +1,26 @@
+{
+  "canisters": {
+    "ICP-Microblog-backend": {
+      "main": "src/ICP-Microblog-backend/main.mo",
+      "type": "motoko"
+    },
+    "ICP-Microblog-frontend": {
+      "dependencies": [
+        "ICP-Microblog-backend"
+      ],
+      "source": [
+        "src/ICP-Microblog-frontend/dist"
+      ],
+      "type": "assets",
+      "workspace": "ICP-Microblog-frontend"
+    }
+  },
+  "defaults": {
+    "build": {
+      "args": "",
+      "packtool": ""
+    }
+  },
+  "output_env_file": ".env",
+  "version": 1
+}
